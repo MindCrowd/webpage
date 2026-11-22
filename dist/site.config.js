@@ -13,11 +13,11 @@ window.PROJECT_CONFIG = {
     university: "Bilkent University",
     department: "Computer Engineering",
     course: "CS491/492 · Senior Design Project",
-    teamId: "", // e.g. "T26xx"
+    teamId: "T2626",
     year: "2026",
     websiteUrl: "", // Detected automatically on GitHub Pages; optional custom URL override
     contactEmail: "", // Optional team contact address
-    lastUpdated: "2026-10-22"
+    lastUpdated: "2026-11-22"
   },
   github: {
     organization: "MindCrowd", // Local preview fallback; hosted GitHub Pages detects the current owner
@@ -58,9 +58,18 @@ window.PROJECT_CONFIG = {
     // CS491 deliverables: https://www.cs.bilkent.edu.tr/~cs4912/current/CS491_deliverables.html
     { title: "Logbook", category: "CS491 deliverables", description: "Personal CS491/492 progress journals for each team member.", date: "", format: "Online journals", url: "", status: "To be added" },
     { title: "Project Information Form", category: "CS491 deliverables", description: "Project identity, summary, academic guidance, and website address.", date: "2026-10-20", format: "DOCX", url: "documents/project-information-form-2026-10-20.docx", label: "Download DOCX", status: "Available" },
-    { title: "Project Specification Document", category: "CS491 deliverables", description: "Project scope, requirements, constraints, standards, and professional responsibilities.", date: "", format: "PDF", url: "", status: "To be added" },
+    { title: "Project Specification Document", category: "CS491 deliverables", description: "Project scope, requirements, constraints, standards, and professional responsibilities.", date: "2026-11-22", format: "DOCX", url: "documents/T2626_Project_Specification_Document.docx", label: "Download DOCX", status: "Available" },
     { title: "Analysis and Requirements Report", category: "CS491 deliverables", description: "System analysis and requirements, project plan, risks, teamwork, and learning strategy.", date: "", format: "PDF", url: "", status: "To be added" },
     { title: "Presentation and Demo", category: "CS491 deliverables", description: "First-semester progress presentation and demonstration of the project.", date: "", format: "Slides / demo", url: "", status: "To be added" },
+    {
+      title: "Meeting minutes 01 — 18 Nov 2026",
+      category: "Meeting minutes",
+      description: "Project specification questions and review of current progress.",
+      date: "2026-11-18",
+      format: "PDF · 3 pages",
+      url: "documents/T2626_MeetingMinutesReport_01_18112026_v1.pdf",
+      status: "Available"
+    },
     {
       title: "Meeting minutes 01",
       category: "Meeting minutes",
