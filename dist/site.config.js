@@ -17,7 +17,7 @@ window.PROJECT_CONFIG = {
     year: "2026",
     websiteUrl: "", // Detected automatically on GitHub Pages; optional custom URL override
     contactEmail: "", // Optional team contact address
-    lastUpdated: "2026-11-22"
+    lastUpdated: "2026-12-17"
   },
   github: {
     organization: "MindCrowd", // Local preview fallback; hosted GitHub Pages detects the current owner
@@ -59,8 +59,17 @@ window.PROJECT_CONFIG = {
     { title: "Logbook", category: "CS491 deliverables", description: "Personal CS491/492 progress journals for each team member.", date: "", format: "Online journals", url: "", status: "To be added" },
     { title: "Project Information Form", category: "CS491 deliverables", description: "Project identity, summary, academic guidance, and website address.", date: "2026-10-20", format: "DOCX", url: "documents/project-information-form-2026-10-20.docx", label: "Download DOCX", status: "Available" },
     { title: "Project Specification Document", category: "CS491 deliverables", description: "Project scope, requirements, constraints, standards, and professional responsibilities.", date: "2026-11-22", format: "DOCX", url: "documents/T2626_Project_Specification_Document.docx", label: "Download DOCX", status: "Available" },
-    { title: "Analysis and Requirements Report", category: "CS491 deliverables", description: "System analysis and requirements, project plan, risks, teamwork, and learning strategy.", date: "", format: "PDF", url: "", status: "To be added" },
+    { title: "Analysis and Requirements Report", category: "CS491 deliverables", description: "System analysis and requirements, project plan, risks, teamwork, and learning strategy.", date: "2026-12-17", format: "PDF · 81 pages", url: "documents/T2626_Analysis_and_Requirements_Report.pdf", status: "Available" },
     { title: "Presentation and Demo", category: "CS491 deliverables", description: "First-semester progress presentation and demonstration of the project.", date: "", format: "Slides / demo", url: "", status: "To be added" },
+    {
+      title: "Meeting minutes 03 — 7 Dec 2026",
+      category: "Meeting minutes",
+      description: "Project progress, demo expectations, and guidance on the Analysis and Requirements Report.",
+      date: "2026-12-07",
+      format: "PDF · 2 pages",
+      url: "documents/T2626_MeetingMinutesReport_03_07122026_v1.pdf",
+      status: "Available"
+    },
     {
       title: "Meeting minutes 01 — 18 Nov 2026",
       category: "Meeting minutes",
