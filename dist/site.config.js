@@ -17,7 +17,7 @@ window.PROJECT_CONFIG = {
     year: "2026",
     websiteUrl: "", // Detected automatically on GitHub Pages; optional custom URL override
     contactEmail: "", // Optional team contact address
-    lastUpdated: "2026-12-17"
+    lastUpdated: "2026-12-20"
   },
   github: {
     organization: "MindCrowd", // Local preview fallback; hosted GitHub Pages detects the current owner
@@ -28,7 +28,7 @@ window.PROJECT_CONFIG = {
       name: "MINDCROWD plugin",
       tag: "MAIN REPOSITORY",
       description: "The reusable Unity package: individual NPC behavior, crowd simulation, navigation, resource management, and developer tools.",
-      url: "", // Add your main/plugin GitHub repository URL here
+      repository: "waypoint",
       label: "View on GitHub"
     },
     {
